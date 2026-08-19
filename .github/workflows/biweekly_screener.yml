@@ -1,10 +1,5 @@
-            name: Biweekly S&P 500 IT Screener
+﻿name: Biweekly S&P 500 IT Screener
 
-# Triggers:
-#   - Automatic: every Monday at 13:00 UTC (7am Mexico City / Villahermosa).
-#     The run_pipeline.py script checks the ISO week and skips odd weeks.
-#   - Manual: workflow_dispatch button in the GitHub UI. Uses --force to run
-#     regardless of week parity.
 on:
   schedule:
     - cron: "0 13 * * MON"
@@ -43,8 +38,6 @@ jobs:
           ENVEOF
 
       - name: Run pipeline
-        # If dispatched manually (workflow_dispatch), use --force to bypass
-        # the bi-weekly gating. Otherwise let run_pipeline.py decide by week.
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python run_pipeline.py --force
