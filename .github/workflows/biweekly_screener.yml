@@ -1,4 +1,4 @@
-name: Biweekly S&P 500 IT Screener
+            name: Biweekly S&P 500 IT Screener
 
 # Triggers:
 #   - Automatic: every Monday at 13:00 UTC (7am Mexico City / Villahermosa).
@@ -24,6 +24,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: "pip"
+          cache-dependency-path: requirements_v3.txt
 
       - name: Install dependencies
         run: |
