@@ -1,0 +1,74 @@
+ticker,security,gics_sub_industry,industry_group_code,industry_group_name,bucket
+AAPL,Apple Inc.,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+ACN,Accenture,IT Consulting & Other Services,4510,Software & Services,software
+ADBE,Adobe Inc.,Application Software,4510,Software & Services,software
+ADI,Analog Devices,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+ADSK,Autodesk,Application Software,4510,Software & Services,software
+AKAM,Akamai Technologies,Internet Services & Infrastructure,4510,Software & Services,software
+AMAT,Applied Materials,Semiconductor Materials & Equipment,4530,Semiconductors & Semiconductor Equipment,semis
+AMD,Advanced Micro Devices,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+ANET,Arista Networks,Communications Equipment,4520,Technology Hardware & Equipment,hardware
+APH,Amphenol,Electronic Components,4520,Technology Hardware & Equipment,hardware
+AVGO,Broadcom,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+CDNS,Cadence Design Systems,Application Software,4510,Software & Services,software
+CDW,CDW Corporation,Technology Distributors,4520,Technology Hardware & Equipment,hardware
+CIEN,Ciena,Communications Equipment,4520,Technology Hardware & Equipment,hardware
+COHR,Coherent Corp.,Electronic Components,4520,Technology Hardware & Equipment,hardware
+CRM,Salesforce,Application Software,4510,Software & Services,software
+CRWD,CrowdStrike,Systems Software,4510,Software & Services,software
+CSCO,Cisco,Communications Equipment,4520,Technology Hardware & Equipment,hardware
+CTSH,Cognizant,IT Consulting & Other Services,4510,Software & Services,software
+DDOG,Datadog,Application Software,4510,Software & Services,software
+DELL,Dell Technologies,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+FFIV,"F5, Inc.",Communications Equipment,4520,Technology Hardware & Equipment,hardware
+FICO,Fair Isaac,Application Software,4510,Software & Services,software
+FLEX,Flex Ltd.,Electronic Manufacturing Services,4520,Technology Hardware & Equipment,hardware
+FSLR,First Solar,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+FTNT,Fortinet,Systems Software,4510,Software & Services,software
+GDDY,GoDaddy,Internet Services & Infrastructure,4510,Software & Services,software
+GEN,Gen Digital,Systems Software,4510,Software & Services,software
+GLW,Corning Inc.,Electronic Components,4520,Technology Hardware & Equipment,hardware
+HPE,Hewlett Packard Enterprise,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+HPQ,HP Inc.,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+IBM,IBM,IT Consulting & Other Services,4510,Software & Services,software
+INTC,Intel,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+INTU,Intuit,Application Software,4510,Software & Services,software
+IT,Gartner,IT Consulting & Other Services,4510,Software & Services,software
+JBL,Jabil,Electronic Manufacturing Services,4520,Technology Hardware & Equipment,hardware
+KEYS,Keysight Technologies,Electronic Equipment & Instruments,4520,Technology Hardware & Equipment,hardware
+KLAC,KLA Corporation,Semiconductor Materials & Equipment,4530,Semiconductors & Semiconductor Equipment,semis
+LITE,Lumentum,Communications Equipment,4520,Technology Hardware & Equipment,hardware
+LRCX,Lam Research,Semiconductor Materials & Equipment,4530,Semiconductors & Semiconductor Equipment,semis
+MCHP,Microchip Technology,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+MPWR,Monolithic Power Systems,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+MRVL,Marvell Technology,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+MSFT,Microsoft,Systems Software,4510,Software & Services,software
+MSI,Motorola Solutions,Communications Equipment,4520,Technology Hardware & Equipment,hardware
+MU,Micron Technology,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+NOW,ServiceNow,Systems Software,4510,Software & Services,software
+NTAP,NetApp,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+NVDA,Nvidia,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+NXPI,NXP Semiconductors,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+ON,ON Semiconductor,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+ORCL,Oracle Corporation,Application Software,4510,Software & Services,software
+PANW,Palo Alto Networks,Systems Software,4510,Software & Services,software
+PLTR,Palantir Technologies,Application Software,4510,Software & Services,software
+PTC,PTC Inc.,Application Software,4510,Software & Services,software
+Q,Qnity Electronics,Semiconductor Materials & Equipment,4530,Semiconductors & Semiconductor Equipment,semis
+QCOM,Qualcomm,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+ROP,Roper Technologies,Electronic Equipment & Instruments,4520,Technology Hardware & Equipment,hardware
+SMCI,Supermicro,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+SNDK,Sandisk,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+SNPS,Synopsys,Application Software,4510,Software & Services,software
+STX,Seagate Technology,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+SWKS,Skyworks Solutions,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+TDY,Teledyne Technologies,Electronic Equipment & Instruments,4520,Technology Hardware & Equipment,hardware
+TEL,TE Connectivity,Electronic Manufacturing Services,4520,Technology Hardware & Equipment,hardware
+TER,Teradyne,Semiconductor Materials & Equipment,4530,Semiconductors & Semiconductor Equipment,semis
+TRMB,Trimble Inc.,Application Software,4510,Software & Services,software
+TXN,Texas Instruments,Semiconductors,4530,Semiconductors & Semiconductor Equipment,semis
+TYL,Tyler Technologies,Application Software,4510,Software & Services,software
+VRSN,Verisign,Internet Services & Infrastructure,4510,Software & Services,software
+WDAY,"Workday, Inc.",Application Software,4510,Software & Services,software
+WDC,Western Digital,"Technology Hardware, Storage & Peripherals",4520,Technology Hardware & Equipment,hardware
+ZBRA,Zebra Technologies,Electronic Equipment & Instruments,4520,Technology Hardware & Equipment,hardware

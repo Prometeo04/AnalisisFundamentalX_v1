@@ -1,0 +1,15 @@
+# Step 1 (universe)
+pandas>=2.0
+requests>=2.31
+lxml>=5.0
+html5lib>=1.1
+
+# Step 3 (fetch)
+python-dotenv>=1.0
+pyarrow>=14.0
+
+# Step 7 (report)
+matplotlib>=3.7
+
+# finratios comes from GitHub, installed separately:
+#   pip install git+https://github.com/Prometeo04/finratios.git
